@@ -1,0 +1,1 @@
+Drop dashboard screenshots here (overview.png, churn.png, etc.) — referenced from README.md

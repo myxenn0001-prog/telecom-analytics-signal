@@ -1,0 +1,8 @@
+pandas>=2.0.0
+duckdb>=0.10.0
+streamlit>=1.32.0
+plotly>=5.18.0
+faker>=22.0.0
+ollama>=0.1.7
+reportlab>=4.0.0
+matplotlib>=3.8.0
